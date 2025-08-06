@@ -1,0 +1,75 @@
+{
+    "Routes": [
+
+
+        {
+            //https://localhost:7212/api/Flight
+            "DownstreamPathTemplate": "/api/Flight/{everything}",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5039
+                }
+            ],
+
+
+            "UpstreamPathTemplate": "/Flight/{everything}",
+            "UpstreamHttpMethod": [ "Get", "Post", "Put", "Delete" ]
+        }
+        ,
+        {
+            //https://localhost:7212/api/Booking/2
+            "DownstreamPathTemplate": "/api/Booking/{everything}",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5080
+                }
+            ],
+
+
+            "UpstreamPathTemplate": "/Booking/{everything}",
+            "UpstreamHttpMethod": [ "Get", "Post" ]
+        },
+        {
+
+            "DownstreamPathTemplate": "/api/CheckIn/{everything}",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5002
+                }
+            ],
+
+
+            "UpstreamPathTemplate": "/CheckIn/{everything}",
+            "UpstreamHttpMethod": [ "Post", "Get" ]
+        }
+        ,
+        {
+
+            "DownstreamPathTemplate": "/api/Action/{everything}",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5134
+                }
+            ],
+
+
+            "UpstreamPathTemplate": "/Action/{everything}",
+            "UpstreamHttpMethod": [ "Post" ]
+        }
+
+
+    ],
+    "GlobalConfiguration": {
+
+        "BaseUrl": "http://localhost:5265"
+    }
+}
+
