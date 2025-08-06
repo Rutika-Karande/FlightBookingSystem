@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RegisterLogin", "RegisterLogin\RegisterLogin.csproj", "{1FE1EA13-D81D-46F9-A784-BC25106C5310}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlightMicroservice", "FlightMicroservice\FlightMicroservice.csproj", "{0D6292DF-A4FE-4E5B-B5D1-C3AA4D0DCE5F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookingMicroservice", "BookingMicroservice\BookingMicroservice.csproj", "{3F89C64E-45BA-4E78-BF90-1FE7DC5B2E5A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CheckInMicroservice", "CheckInMicroservice\CheckInMicroservice.csproj", "{6F8A1135-33A7-4414-BB41-C335E1DF6AB9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlightBookingAPI_GATEWAY", "FlightBookingAPI_GATEWAY\FlightBookingAPI_GATEWAY.csproj", "{BC234B88-7430-4754-8082-2E72D5E87F43}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1FE1EA13-D81D-46F9-A784-BC25106C5310}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1FE1EA13-D81D-46F9-A784-BC25106C5310}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1FE1EA13-D81D-46F9-A784-BC25106C5310}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1FE1EA13-D81D-46F9-A784-BC25106C5310}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0D6292DF-A4FE-4E5B-B5D1-C3AA4D0DCE5F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D6292DF-A4FE-4E5B-B5D1-C3AA4D0DCE5F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D6292DF-A4FE-4E5B-B5D1-C3AA4D0DCE5F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D6292DF-A4FE-4E5B-B5D1-C3AA4D0DCE5F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F89C64E-45BA-4E78-BF90-1FE7DC5B2E5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F89C64E-45BA-4E78-BF90-1FE7DC5B2E5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F89C64E-45BA-4E78-BF90-1FE7DC5B2E5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F89C64E-45BA-4E78-BF90-1FE7DC5B2E5A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6F8A1135-33A7-4414-BB41-C335E1DF6AB9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F8A1135-33A7-4414-BB41-C335E1DF6AB9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F8A1135-33A7-4414-BB41-C335E1DF6AB9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F8A1135-33A7-4414-BB41-C335E1DF6AB9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BC234B88-7430-4754-8082-2E72D5E87F43}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC234B88-7430-4754-8082-2E72D5E87F43}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC234B88-7430-4754-8082-2E72D5E87F43}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC234B88-7430-4754-8082-2E72D5E87F43}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
